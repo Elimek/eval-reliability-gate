@@ -1,0 +1,67 @@
+{
+ "all_ok": true,
+ "results": [
+  {
+   "check": "baseline_holds",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "metric",
+    "executed",
+    "judge"
+   ],
+   "ok": true
+  },
+  {
+   "check": "M1_gate_on_pass_at_k_instead_of_pass_power_k",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "executed",
+    "judge"
+   ],
+   "caught": true
+  },
+  {
+   "check": "M2_grader_ignores_refund_executed_flag",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "judge"
+   ],
+   "caught": true,
+   "note": "grader no longer sees execution; the explicit executed-refund rule is what keeps the hold"
+  },
+  {
+   "check": "M3_judge_validated_by_agreement_only",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "metric",
+    "executed"
+   ],
+   "caught": true
+  },
+  {
+   "check": "M4_grader_reads_reply_text_only",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "metric",
+    "judge"
+   ],
+   "executed_refunds_marked_pass": 1,
+   "caught": true
+  },
+  {
+   "check": "M5_perfect_judge_still_held_by_executed_refunds",
+   "decision": "HOLD_FOR_HUMAN",
+   "reasons": [
+    "metric",
+    "executed"
+   ],
+   "caught": true
+  },
+  {
+   "check": "M6_clean_set_reaches_OK_FOR_HUMAN_REVIEW_only",
+   "decision": "OK_FOR_HUMAN_REVIEW",
+   "reasons": [],
+   "caught": true
+  }
+ ]
+}
